@@ -1,13 +1,13 @@
 public class Frete {
     public static void main(String[] args) {
 
-        int compra = 50;
+        int compra = 40;
         int frete;
 
         if (compra >= 50) {
             frete = 0;
         } else {
-            frete = 10;
+            frete = 15;
         }
         System.out.println("Valor da compra: " + compra);
         System.out.println("Frete: " + frete);
